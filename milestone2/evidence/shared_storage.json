@@ -1,0 +1,31 @@
+{
+  "folder": "https://drive.google.com/drive/folders/1Csj0cwalDKn0kb7Psd3sPy4guDtOHquL",
+  "raw_folder": "https://drive.google.com/drive/folders/1QrQU00QxuG0WzrqnzrADVMKL20WkPC1q",
+  "verified_files": {
+    "311": [
+      {
+        "id": "144ANLJ646EqIHe9EnuAP5j-JXM1_OphD",
+        "title": "service_requests_2025-07-01_to_2026-11-09.ndjson",
+        "size": "951182076",
+        "shared": true,
+        "url": "https://drive.google.com/file/d/144ANLJ646EqIHe9EnuAP5j-JXM1_OphD/view?usp=drivesdk"
+      },
+      {
+        "id": "1ydGuwlhrWEWOVgg5NLsDXpSV7kEKg3VQ",
+        "title": "complaint_census_2025-07-01_to_2026-11-09.json",
+        "size": "123091",
+        "shared": true,
+        "url": "https://drive.google.com/file/d/1ydGuwlhrWEWOVgg5NLsDXpSV7kEKg3VQ/view?usp=drivesdk"
+      }
+    ],
+    "zip": [
+      {
+        "id": "14Vmk03Mg7d713_2NXKEhjT28UPv4XXo_",
+        "title": "modzcta.geojson",
+        "size": "3150358",
+        "shared": true,
+        "url": "https://drive.google.com/file/d/14Vmk03Mg7d713_2NXKEhjT28UPv4XXo_/view?usp=drivesdk"
+      }
+    ]
+  }
+}

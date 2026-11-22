@@ -32,3 +32,9 @@ python3 05_clean.py
 ```
 
 `04_show_storage.sql` and `06_show_clean.sql` are the DBeaver queries. `cleaning_log.csv` is the row count written by `05_clean.py`.
+
+## Additional local milestone 2 workflow
+
+[milestone2/README.md](milestone2/README.md) contains the separate Docker-based
+workflow for the full downloaded dataset collection, with SQL cleaning,
+validation evidence and reproduction instructions.

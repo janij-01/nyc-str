@@ -1,0 +1,233 @@
+[
+  {
+    "dataset": "311",
+    "check_name": "API census count difference",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Downloaded request count reconciles to the independent complaint-type census for the same date/filter window."
+  },
+  {
+    "dataset": "311",
+    "check_name": "Closed before created",
+    "severity": "recoverable",
+    "affected_rows": 41,
+    "decision": "Retain and flag invalid_resolution_time; exclude from response-time calculations only."
+  },
+  {
+    "dataset": "311",
+    "check_name": "Duplicate keys after initial cleaning",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Unique index built successfully; duplicate keys would stop the transaction."
+  },
+  {
+    "dataset": "311",
+    "check_name": "Missing coordinates",
+    "severity": "recoverable",
+    "affected_rows": 1008,
+    "decision": "Keep record; no spatial interpolation during initial cleaning."
+  },
+  {
+    "dataset": "311",
+    "check_name": "Missing or non-five-digit ZIP",
+    "severity": "recoverable",
+    "affected_rows": 18,
+    "decision": "Keep record; omit only from ZIP aggregates until spatial recovery is implemented."
+  },
+  {
+    "dataset": "311",
+    "check_name": "Outside requested date window",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Stop validation; inspect the downloaded API filter."
+  },
+  {
+    "dataset": "311",
+    "check_name": "Unparsed created date",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Stop validation if temporal filtering cannot be verified."
+  },
+  {
+    "dataset": "calendar",
+    "check_name": "Duplicate keys after initial cleaning",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Unique index built successfully; duplicate keys would stop the transaction."
+  },
+  {
+    "dataset": "calendar",
+    "check_name": "Invalid date or availability",
+    "severity": "recoverable",
+    "affected_rows": 0,
+    "decision": "Retain NULL; exclude invalid field from calendar summaries."
+  },
+  {
+    "dataset": "calendar",
+    "check_name": "Invalid minimum or maximum nights",
+    "severity": "recoverable",
+    "affected_rows": 143,
+    "decision": "Retain and flag; exclude invalid bounds from minimum-stay calculations."
+  },
+  {
+    "dataset": "complaint census",
+    "check_name": "Missing or negative group count",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Stop validation; group counts must be usable for completeness reconciliation."
+  },
+  {
+    "dataset": "listings",
+    "check_name": "Duplicate keys after initial cleaning",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Unique index built successfully; duplicate keys would stop the transaction."
+  },
+  {
+    "dataset": "listings",
+    "check_name": "Invalid minimum nights",
+    "severity": "recoverable",
+    "affected_rows": 0,
+    "decision": "Flag records; do not infer stay category from invalid minimum nights."
+  },
+  {
+    "dataset": "listings",
+    "check_name": "Invalid or missing coordinates",
+    "severity": "recoverable",
+    "affected_rows": 0,
+    "decision": "Retain row; exclude from spatial joins until resolved."
+  },
+  {
+    "dataset": "listings",
+    "check_name": "Missing last review, latest snapshot",
+    "severity": "recoverable",
+    "affected_rows": 8114,
+    "decision": "Keep NULL; use availability OR review as activity proxy."
+  },
+  {
+    "dataset": "listings",
+    "check_name": "Missing license, latest snapshot",
+    "severity": "recoverable",
+    "affected_rows": 24791,
+    "decision": "Keep NULL; lack of an exact match does not prove illegal operation."
+  },
+  {
+    "dataset": "listings",
+    "check_name": "Missing price in oldest snapshot",
+    "severity": "recoverable",
+    "affected_rows": 36261,
+    "decision": "No historical price comparison using this field; all source prices are blank in December 2025."
+  },
+  {
+    "dataset": "listings",
+    "check_name": "Missing price, latest snapshot",
+    "severity": "recoverable",
+    "affected_rows": 10512,
+    "decision": "Keep NULL; exclude from price summaries only, never impute zero."
+  },
+  {
+    "dataset": "neighbourhood boundaries",
+    "check_name": "Missing geometry",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Stop validation; inspect GeoJSON source."
+  },
+  {
+    "dataset": "neighbourhood boundaries",
+    "check_name": "Repeated borough/name feature keys (extra features)",
+    "severity": "recoverable",
+    "affected_rows": 3,
+    "decision": "Keep all geometry features; dissolve components before any polygon join that assumes one geometry per neighbourhood."
+  },
+  {
+    "dataset": "neighbourhoods",
+    "check_name": "CSV names absent from GeoJSON",
+    "severity": "recoverable",
+    "affected_rows": 0,
+    "decision": "Preserve both source versions; inspect naming mismatch before joining."
+  },
+  {
+    "dataset": "neighbourhoods",
+    "check_name": "Duplicate keys after initial cleaning",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Unique index built successfully; duplicate keys would stop the transaction."
+  },
+  {
+    "dataset": "ose",
+    "check_name": "Airbnb listing references not parsed",
+    "severity": "recoverable",
+    "affected_rows": 5,
+    "decision": "Keep original reference; leave unmatched for manual review."
+  },
+  {
+    "dataset": "ose",
+    "check_name": "Continuation rows",
+    "severity": "recoverable",
+    "affected_rows": 778,
+    "decision": "Fill registration context within ordered workbook blocks; retain source row."
+  },
+  {
+    "dataset": "ose",
+    "check_name": "Missing registration after fill",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Stop validation if any listing is unattached to a registration block."
+  },
+  {
+    "dataset": "ose",
+    "check_name": "Repeated parsed Airbnb listing IDs (extra rows)",
+    "severity": "recoverable",
+    "affected_rows": 40,
+    "decision": "Keep all source associations; reconcile many-to-many links before compliance matching."
+  },
+  {
+    "dataset": "ose",
+    "check_name": "Unparsed expiration date",
+    "severity": "recoverable",
+    "affected_rows": 0,
+    "decision": "Keep NULL; cannot establish validity from expiration date."
+  },
+  {
+    "dataset": "reviews",
+    "check_name": "Duplicate keys after initial cleaning",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Unique index built successfully; duplicate keys would stop the transaction."
+  },
+  {
+    "dataset": "reviews",
+    "check_name": "Unparsed review date",
+    "severity": "recoverable",
+    "affected_rows": 0,
+    "decision": "Retain raw comment; exclude invalid date from time aggregations."
+  },
+  {
+    "dataset": "zip boundaries",
+    "check_name": "Missing geometry",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Stop validation; geometry required for spatial integration."
+  },
+  {
+    "dataset": "zori",
+    "check_name": "Duplicate keys after initial cleaning",
+    "severity": "critical",
+    "affected_rows": 0,
+    "decision": "Unique index built successfully; duplicate keys would stop the transaction."
+  },
+  {
+    "dataset": "zori",
+    "check_name": "Missing monthly rent observations",
+    "severity": "recoverable",
+    "affected_rows": 706520,
+    "decision": "Keep NULL; never forward-fill or replace with zero."
+  },
+  {
+    "dataset": "zori",
+    "check_name": "Nonpositive rent",
+    "severity": "recoverable",
+    "affected_rows": 0,
+    "decision": "Retain and flag; omit from growth calculations."
+  }
+]

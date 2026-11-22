@@ -1,0 +1,23 @@
+# Keep downloaded data, database backups, media and local settings out of Git.
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.pyc
+*.dump
+*.zip
+*.gz
+*.xlsx
+*.pdf
+*.mp4
+*.mov
+*.wav
+*.aiff
+rawdata/
+
+# These bounded JSON files contain execution evidence, not raw datasets.
+!evidence/ingestion.json
+!evidence/validation.json
+!evidence/quality_issues.json
+!evidence/shared_storage.json
