@@ -49,15 +49,15 @@ def main():
         mongo.close()
 
     write_log(log)
-    print("\n另存为新表")
+    print("\nSaved as new tables")
     for step, detail, count in log:
         if step.endswith("_written"):
             print(f"  {detail:<42} {count}")
-    print(f"\ncleaning_log.csv 已写入 {LOG_PATH}")
+    print(f"\ncleaning_log.csv written to {LOG_PATH}")
 
 
 def clean_listings(cur, log):
-    print("① 房源")
+    print("① Listings")
     cur.execute(
         """
         SELECT
@@ -71,19 +71,19 @@ def clean_listings(cur, log):
         """
     )
     rows, ids, price_blank, price_comma, nights_blank, license_blank = cur.fetchone()
-    print(f"⚠ {rows} 行，不同的 id 有 {ids} 个")
-    print(f"⚠ price：{price_blank} 行为空，{price_comma} 行带逗号，其余非空价格带 $")
-    print(f"⚠ minimum_nights：{nights_blank} 行为空")
-    print(f"⚠ license：{license_blank} 行为空。这些行保留，并标记 license_missing")
+    print(f"⚠ {rows} rows, {ids} distinct ids")
+    print(f"⚠ price: {price_blank} blank, {price_comma} with commas, all other prices start with $")
+    print(f"⚠ minimum_nights: {nights_blank} blank")
+    print(f"⚠ license: {license_blank} blank. Kept and flagged with license_missing")
     log += [
         ("listings_price_blank", "raw.listings price is null", price_blank),
         ("listings_nights_blank", "raw.listings minimum_nights is null", nights_blank),
         ("listings_license_blank", "raw.listings license is null", license_blank),
     ]
 
-    print("✓ price 去掉 $ 和逗号，转成 numeric。空的仍是空")
-    print("✓ minimum_nights 转成 integer。空的仍是空")
-    print("✓ 增加 license_missing。空 license 不删除")
+    print("✓ price: removed $ and commas, converted to numeric. Blanks stay blank")
+    print("✓ minimum_nights: converted to integer. Blanks stay blank")
+    print("✓ added license_missing. Blank licenses are not deleted")
     cur.execute("CREATE SCHEMA IF NOT EXISTS clean")
     cur.execute("DROP TABLE IF EXISTS clean.listings")
     cur.execute(
@@ -127,17 +127,17 @@ def clean_listings(cur, log):
         """
     )
     sample = cur.fetchone()
-    print("\n同一条记录：清洗前 vs 清洗后")
+    print("\nSame record: before vs after cleaning")
     print(f"  id                  {sample[0]}")
     print(f"  price               {sample[1]}  ->  {sample[2]}")
     print(f"  minimum_nights      {sample[3]}  ->  {sample[4]}")
-    license_text = sample[5] if sample[5] else "(空)"
+    license_text = sample[5] if sample[5] else "(blank)"
     print(f"  license             {license_text}  ->  {license_text}, license_missing={sample[6]}")
     print()
 
 
 def clean_registrations(cur, log):
-    print("② 登记表")
+    print("② Registrations")
     cur.execute(
         """
         SELECT
@@ -147,10 +147,10 @@ def clean_registrations(cur, log):
         """
     )
     rows, continuations = cur.fetchone()
-    print(f"⚠ {rows} 行里有 {continuations} 行续行：登记号为空，只填了平台和链接")
-    print("✓ 续行补上上一行的登记号")
-    print("✓ 拆成 clean.str_registrations（一个登记号一行）和 clean.registration_listings（一个链接一行）")
-    print(f"✓ 状态是 {VALID_STATUS} 的标成 is_valid。其他状态保留，is_valid 为 false")
+    print(f"⚠ {continuations} of {rows} rows are continuation rows: blank registration number, only platform and link")
+    print("✓ continuation rows filled with the registration number from the row above (sheet order)")
+    print("✓ split into clean.str_registrations (one row per registration) and clean.registration_listings (one row per link)")
+    print(f"✓ status {VALID_STATUS} marked is_valid. Other statuses kept with is_valid = false")
 
     cur.execute("DROP TABLE IF EXISTS clean.str_registrations")
     cur.execute(
@@ -243,11 +243,11 @@ def clean_registrations(cur, log):
         """
     )
     after, listing_url = cur.fetchone()
-    print("\n同一条记录：清洗前 vs 清洗后")
-    print(f"  registration_number  (空)  ->  {after}")
+    print("\nSame record: before vs after cleaning")
+    print(f"  registration_number  (blank)  ->  {after}")
     print(f"  listing_url          {listing_url}")
-    print(f"  登记表 {registration_count} 行，其中有效 {valid_count} 行")
-    print(f"  房源链接 {link_count} 行")
+    print(f"  registrations {registration_count} rows, {valid_count} valid")
+    print(f"  listing links {link_count} rows")
     print()
 
 
@@ -301,16 +301,16 @@ def clean_complaints(mongo, log):
     if kept:
         target.insert_many(kept)
     written = target.count_documents({})
-    print(f"⚠ 原始 {source.count_documents({})} 条，其中 {dropped} 条不是非法短租投诉")
-    print(f"⚠ {missing_coords} 条缺坐标。这些条保留，并标记 coords_missing")
-    print("✓ 从 location.coordinates 取出经度、纬度")
-    print(f"✓ 只保留 {KEEP_DESCRIPTOR}")
-    print("\n同一条记录：清洗前 vs 清洗后")
+    print(f"⚠ {source.count_documents({})} raw documents, {dropped} are not illegal-hotel complaints")
+    print(f"⚠ {missing_coords} have no coordinates. Kept and flagged with coords_missing")
+    print("✓ longitude and latitude taken from location.coordinates")
+    print(f"✓ kept only {KEEP_DESCRIPTOR}")
+    print("\nSame record: before vs after cleaning")
     print(f"  unique_key   {sample[3]}")
     print(f"  location     {sample[0]}")
     print(f"  longitude    {sample[1]}")
     print(f"  latitude     {sample[2]}")
-    print(f"  清洗后 {written} 条")
+    print(f"  {written} documents after cleaning")
     print()
     log += [
         ("complaints_dropped", "non-matching complaints left out", dropped),
