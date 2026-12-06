@@ -110,7 +110,7 @@ p1b <- ggplot(tz, aes(value, modzcta, fill=series)) +
   labs(title="Ten ZIP areas with the most active short-stay listings",
        subtitle="September 14, 2026. Postal ZIPs folded into a MODZCTA are counted with that area.",
        x="Count inside the ZIP area", y=NULL, caption=cap) +
-  th + theme(panel.grid.major.y=element_blank(), legend.position="right")
+  th + theme(panel.grid.major.y=element_blank(), legend.position="right", plot.caption.position="plot")
 ggsave("Q1_top_zips.png", p1b, width=8.4, height=5.2, dpi=140, bg="white")
 
 ## Q2 companion — unmatched share by borough (the main chart already shows host size and room type)
