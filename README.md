@@ -32,3 +32,16 @@ python3 05_clean.py
 ```
 
 `04_show_storage.sql` and `06_show_clean.sql` are the DBeaver queries. `cleaning_log.csv` is the row count written by `05_clean.py`.
+
+## Final charts
+
+These five files build the December 9 charts. The raw files are already loaded. Do not re-import them.
+
+```bash
+psql "$PG_DSN" -f 11_clean_extra.sql
+psql "$PG_DSN" -f 10_serving.sql
+psql "$PG_DSN" -f 20_checks.sql
+PGHOST=... PGPORT=5432 PGDATABASE=nyc_str PGUSER=... PGPASSWORD=... PGSSLMODE=require Rscript charts.R
+```
+
+`charts.R` reads only `serving.q1_zip_supply`, `serving.q2_short_listings`, `serving.q3_midterm_supply`, and `serving.q4_zip_outcomes`. It writes one main chart and one companion chart per question. The password stays in the environment. `10_serving.sql` maps a postal ZIP from both the MODZCTA `zcta` field and its `label`, so 11249, 10118, and 11243 are counted with the area they are folded into.
