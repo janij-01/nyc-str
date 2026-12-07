@@ -1,0 +1,77 @@
+{
+  "checked_at": "2026-12-06T23:29:18.947559+00:00",
+  "sources": [
+    {
+      "date": "2025-12-04",
+      "method": "verified existing local source",
+      "file": "data/raw/inside-airbnb/nyc-2025-12-04-listings.csv.gz"
+    },
+    {
+      "date": "2026-03-16",
+      "method": "verified existing local source",
+      "file": "data/raw/inside-airbnb/nyc-2026-03-16-listings.csv.gz"
+    },
+    {
+      "date": "2026-06-14",
+      "method": "verified existing local source",
+      "file": "data/raw/inside-airbnb/nyc-2026-06-14-listings.csv.gz"
+    },
+    {
+      "date": "2026-09-14",
+      "method": "verified existing local source",
+      "file": "data/raw/inside-airbnb/nyc-2026-09-14-listings.csv.gz"
+    },
+    {
+      "date": "2026-10-04",
+      "method": "downloaded detailed snapshot",
+      "url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-10-04/data/listings.csv.gz",
+      "file": "data/raw/inside-airbnb/nyc-2026-10-04-listings.csv.gz",
+      "rows": 29577,
+      "sha256": "1318db93ef2e508fafbcd212239f7b71bdacb169b5a91c5ffb59cf360d2c6bc7"
+    },
+    {
+      "date": "2025-06-04",
+      "method": "downloaded detailed snapshot",
+      "url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2025-06-04/data/listings.csv.gz",
+      "file": "data/raw/inside-airbnb/nyc-2025-06-04-listings.csv.gz",
+      "rows": 36587,
+      "sha256": "1ff69526588a1a16c8b3b5861a13e111457255f23765e0c77f03fa186e6bb812"
+    },
+    {
+      "date": "2026-01-15",
+      "method": "downloaded detailed snapshot",
+      "url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-01-15/data/listings.csv.gz",
+      "file": "data/raw/inside-airbnb/nyc-2026-01-15-listings.csv.gz",
+      "rows": 36282,
+      "sha256": "3ed2484fa1667c65391bff2c4c5e9b955762f91b49ef2d00286f7b9bab91347a"
+    },
+    {
+      "date": "2026-04-14",
+      "method": "downloaded detailed snapshot",
+      "url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-04-14/data/listings.csv.gz",
+      "file": "data/raw/inside-airbnb/nyc-2026-04-14-listings.csv.gz",
+      "rows": 35036,
+      "sha256": "a20762611b049730f870551d4a6361083a05b848fdcccaaeea5d28f549711801"
+    },
+    {
+      "date": "2026-05-14",
+      "method": "downloaded detailed snapshot",
+      "url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-05-14/data/listings.csv.gz",
+      "file": "data/raw/inside-airbnb/nyc-2026-05-14-listings.csv.gz",
+      "rows": 28994,
+      "sha256": "d86d63ebbb738e3625d9778da76002d4a184e18c82844a5b4ac95e66617fde06"
+    },
+    {
+      "date": "2025-10-01",
+      "url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2025-10-01/data/listings.csv.gz",
+      "status": "unavailable",
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "date": "2025-03-01",
+      "url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2025-03-01/data/listings.csv.gz",
+      "status": "unavailable",
+      "reason": "HTTP Error 403: Forbidden"
+    }
+  ]
+}

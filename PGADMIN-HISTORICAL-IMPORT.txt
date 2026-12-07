@@ -1,0 +1,50 @@
+NYC historical rental data — pgAdmin upload guide
+
+Prepared local folder: /Users/an/Documents/Fall26/data-engineer/final-project
+Database: nyc_rental_explorer on DE PostgreSQL (AWS)
+
+1. In pgAdmin, connect to DE PostgreSQL (AWS). Expand Databases and select nyc_rental_explorer.
+2. Right-click nyc_rental_explorer and choose PSQL Tool. Use PSQL Tool, not Query Tool: the import reads CSV files from your Mac.
+3. Paste this one line and press Enter:
+\i '/Users/an/Documents/Fall26/data-engineer/final-project/sql/load_all.psql'
+4. Let it finish. Expect COMMIT followed by verification tables. If the output ends with (END), press q to leave the results pager.
+5. Check the totals below and confirm invalid_boundaries = 0 and every source status = ready.
+
+Expected totals:
+listing_snapshots: 381,451
+neighborhoods: 230
+market_areas: 182
+residential_monthly: 184,730
+
+Snapshot | Clean rows | Positive prices | Rejected rows
+2023-03-06 | 42,931 | 42,904 | 0
+2023-12-04 | 39,627 | 39,627 | 0
+2025-06-04 | 36,587 | 21,690 | 0
+2025-12-04 | 36,261 | 0 | 0
+2026-01-15 | 36,282 | 0 | 0
+2026-03-16 | 35,979 | 21,435 | 0
+2026-04-14 | 35,036 | 20,693 | 0
+2026-05-14 | 28,994 | 20,069 | 0
+2026-06-14 | 30,259 | 21,515 | 0
+2026-09-14 | 29,918 | 19,406 | 0
+2026-10-04 | 29,577 | 19,401 | 0
+
+The 2023-03-06 date is inferred and provisional, not a verified scrape date. source_files.date_basis and date_note preserve this distinction. Display it as March 2023 (date inferred). Do not claim a July 2023 scrape.
+December 2025 and January 2026 have no usable positive price quotes; their counts remain available.
+The pre-law summary has no bedroom or accommodates fields. Those values stay NULL. For consistent historical comparisons use rental.historical_neighborhood_metrics, which includes all bedroom sizes and groups by room type and stay category.
+Historical counts describe visible advertised listings, not occupied units or bookings. 30+ night Airbnb listings are distinct from conventional residential rental listings.
+StreetEasy history remains in rental.residential_latest; no unverified neighborhood crosswalk is applied.
+
+What the loader does:
+Loads all cleaned CSVs in a single transaction, checks row counts, preserves source fingerprints, updates existing matching records and adds new snapshots. No tables are dropped. A repeated run is safe for the same prepared source files. Raw downloads remain unchanged. The new columns on source_files are added automatically.
+
+If an error occurs:
+Do not continue running individual import steps. If the prompt indicates an open/failed transaction, enter ROLLBACK; then send the first ERROR and its nearby lines. A connection interruption before COMMIT rolls the transaction back.
+Do not use Query Tool or a server-side COPY command: AWS cannot read CSV paths on your Mac. The desktop pgAdmin PSQL Tool must be enabled and have a valid PostgreSQL binary path if pgAdmin asks for one.
+
+Verify again later in Query Tool:
+SELECT snapshot_date, date_basis, sum(listing_count) AS listings, sum(priced_count) AS priced_listings
+FROM rental.historical_neighborhood_metrics
+GROUP BY snapshot_date, date_basis ORDER BY snapshot_date;
+
+No database upload was performed by Codex. Dashboard display updates are a separate step after the import is confirmed.

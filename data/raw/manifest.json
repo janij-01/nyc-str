@@ -1,0 +1,78 @@
+{
+  "organized_at_utc": "2026-12-06T23:03:29.859591+00:00",
+  "files": [
+    {
+      "path": "data/raw/inside-airbnb/nyc-2026-09-14-listings.csv.gz",
+      "sha256": "a67bf574e47aa6eba5b2262987dbd9684f206d5cd0183470056f9c936b8e7ae1",
+      "bytes": 16005851
+    },
+    {
+      "path": "data/raw/inside-airbnb/nyc-2026-09-14-neighborhoods.geojson",
+      "sha256": "c0d3f80e341a4a95c40f37fc54c4af890c834bb30b5b27308e04033b05e9c3e7",
+      "bytes": 634167
+    },
+    {
+      "path": "data/raw/streeteasy/master-report-2026-12-06.zip",
+      "sha256": "54a0bd99ed173495178fa62d4d77aea7226878d3cfa32ec5b0a2a02574e99b61",
+      "bytes": 2511622
+    },
+    {
+      "path": "data/raw/catalogs/insideairbnb-downloads-2026-12-06.html",
+      "sha256": "5f87fa319972cd40fe3f1c41ed21376c77b1980051490114a278a82a61ff6e2e",
+      "bytes": 581057
+    },
+    {
+      "path": "data/raw/geography/nyc-nta-2010.geojson",
+      "sha256": "776fc70d8a3090af174615e9533e501735ccf9e7283324649e5d2b0d3e6f463e",
+      "bytes": 2389445
+    },
+    {
+      "path": "data/raw/inside-airbnb/nyc-2025-06-04-listings.csv.gz",
+      "sha256": "1ff69526588a1a16c8b3b5861a13e111457255f23765e0c77f03fa186e6bb812",
+      "bytes": 18169781,
+      "source_url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2025-06-04/data/listings.csv.gz"
+    },
+    {
+      "path": "data/raw/inside-airbnb/nyc-2025-12-04-listings.csv.gz",
+      "sha256": "bc9d89511d5b67ea5ba3caf5c4580af7857712679dbe72130e635c738610f835",
+      "bytes": 18328158,
+      "source_url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2025-12-04/data/listings.csv.gz"
+    },
+    {
+      "path": "data/raw/inside-airbnb/nyc-2026-01-15-listings.csv.gz",
+      "sha256": "3ed2484fa1667c65391bff2c4c5e9b955762f91b49ef2d00286f7b9bab91347a",
+      "bytes": 15128076,
+      "source_url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-01-15/data/listings.csv.gz"
+    },
+    {
+      "path": "data/raw/inside-airbnb/nyc-2026-03-16-listings.csv.gz",
+      "sha256": "13b4f036bff80bcf6df26d732b3f96059827022110e09bdb6696ac3c6581baad",
+      "bytes": 17574953,
+      "source_url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-03-16/data/listings.csv.gz"
+    },
+    {
+      "path": "data/raw/inside-airbnb/nyc-2026-04-14-listings.csv.gz",
+      "sha256": "a20762611b049730f870551d4a6361083a05b848fdcccaaeea5d28f549711801",
+      "bytes": 16903457,
+      "source_url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-04-14/data/listings.csv.gz"
+    },
+    {
+      "path": "data/raw/inside-airbnb/nyc-2026-05-14-listings.csv.gz",
+      "sha256": "d86d63ebbb738e3625d9778da76002d4a184e18c82844a5b4ac95e66617fde06",
+      "bytes": 15073840,
+      "source_url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-05-14/data/listings.csv.gz"
+    },
+    {
+      "path": "data/raw/inside-airbnb/nyc-2026-06-14-listings.csv.gz",
+      "sha256": "10eb56b21ec71a838b30ef47b836f3d375269baeed5ff9e5c35ff3c6a98d3ca7",
+      "bytes": 15694632,
+      "source_url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-06-14/data/listings.csv.gz"
+    },
+    {
+      "path": "data/raw/inside-airbnb/nyc-2026-10-04-listings.csv.gz",
+      "sha256": "1318db93ef2e508fafbcd212239f7b71bdacb169b5a91c5ffb59cf360d2c6bc7",
+      "bytes": 16721263,
+      "source_url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-10-04/data/listings.csv.gz"
+    }
+  ]
+}

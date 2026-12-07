@@ -1,0 +1,17 @@
+{
+  "inside_airbnb": {
+    "provider": "Inside Airbnb",
+    "snapshot_date": "2026-09-14",
+    "listings_url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-09-14/data/listings.csv.gz",
+    "boundaries_url": "https://data.insideairbnb.com/united-states/ny/new-york-city/2026-09-14/visualisations/neighbourhoods.geojson",
+    "license": "CC BY 4.0; attribute Inside Airbnb and the snapshot date",
+    "historical_coverage": "11 snapshots spanning March 2023 (date inferred) through October 2026, including two external archives. Irregular coverage; not a continuous panel."
+  },
+  "streeteasy": {
+    "provider": "StreetEasy",
+    "download_url": "https://cdn-charts.streeteasy.com/Master%20Report.zip",
+    "catalog_url": "https://streeteasy.com/blog/data-dashboard/",
+    "download_date": "2026-12-06",
+    "geographic_join": "Only borough and city context is joined to the Airbnb explorer. Neighborhood names are not treated as a verified boundary crosswalk."
+  }
+}

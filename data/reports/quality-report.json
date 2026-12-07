@@ -1,0 +1,267 @@
+{
+  "created_at": "2026-12-06T23:35:51.991259+00:00",
+  "synthetic_records": 0,
+  "airbnb": {
+    "2025-06-04": {
+      "source_rows": 36587,
+      "missing_or_nonpositive_price": 14897,
+      "advertised_under_30": 5266,
+      "advertised_under_30_with_price": 4120,
+      "dashboard_filter_rows": 3198,
+      "dashboard_filter_priced": 2505,
+      "clean_rows": 36587,
+      "rejected_rows": 0,
+      "room_types": {
+        "Entire home/apt": 19566,
+        "Private room": 16375,
+        "Hotel room": 461,
+        "Shared room": 185
+      },
+      "last_scraped_dates": [
+        "2025-06-04",
+        "2025-06-05"
+      ]
+    },
+    "2025-12-04": {
+      "source_rows": 36261,
+      "missing_or_nonpositive_price": 36261,
+      "advertised_under_30": 5248,
+      "dashboard_filter_rows": 3231,
+      "clean_rows": 36261,
+      "rejected_rows": 0,
+      "room_types": {
+        "Private room": 16201,
+        "Entire home/apt": 19452,
+        "Hotel room": 331,
+        "Shared room": 277
+      },
+      "last_scraped_dates": [
+        "2025-12-04",
+        "2025-12-05",
+        "2025-12-06",
+        "2025-12-10",
+        "2025-12-11"
+      ]
+    },
+    "2026-01-15": {
+      "source_rows": 36282,
+      "missing_or_nonpositive_price": 36282,
+      "advertised_under_30": 5289,
+      "dashboard_filter_rows": 3293,
+      "unknown_minimum_nights": 24,
+      "clean_rows": 36282,
+      "rejected_rows": 0,
+      "room_types": {
+        "Private room": 16262,
+        "Entire home/apt": 19284,
+        "Hotel room": 429,
+        "Shared room": 307
+      },
+      "last_scraped_dates": [
+        "2026-01-15",
+        "2026-01-16"
+      ]
+    },
+    "2026-03-16": {
+      "source_rows": 35979,
+      "missing_or_nonpositive_price": 14544,
+      "advertised_under_30": 5488,
+      "dashboard_filter_rows": 3378,
+      "advertised_under_30_with_price": 4890,
+      "dashboard_filter_priced": 3009,
+      "unknown_minimum_nights": 6,
+      "clean_rows": 35979,
+      "rejected_rows": 0,
+      "room_types": {
+        "Entire home/apt": 19348,
+        "Private room": 16031,
+        "Hotel room": 336,
+        "Shared room": 264
+      },
+      "last_scraped_dates": [
+        "2026-03-16",
+        "2026-03-17"
+      ]
+    },
+    "2026-04-14": {
+      "source_rows": 35036,
+      "missing_or_nonpositive_price": 14343,
+      "advertised_under_30": 5539,
+      "advertised_under_30_with_price": 4933,
+      "dashboard_filter_rows": 3050,
+      "dashboard_filter_priced": 2691,
+      "unknown_minimum_nights": 3,
+      "clean_rows": 35036,
+      "rejected_rows": 0,
+      "room_types": {
+        "Entire home/apt": 18884,
+        "Private room": 15519,
+        "Hotel room": 371,
+        "Shared room": 262
+      },
+      "last_scraped_dates": [
+        "2026-04-14",
+        "2026-04-15",
+        "2026-04-16"
+      ]
+    },
+    "2026-05-14": {
+      "source_rows": 28994,
+      "missing_or_nonpositive_price": 8925,
+      "advertised_under_30": 5536,
+      "advertised_under_30_with_price": 5025,
+      "dashboard_filter_rows": 1744,
+      "dashboard_filter_priced": 1473,
+      "unknown_minimum_nights": 3,
+      "clean_rows": 28994,
+      "rejected_rows": 0,
+      "room_types": {
+        "Entire home/apt": 16052,
+        "Private room": 12246,
+        "Hotel room": 492,
+        "Shared room": 204
+      },
+      "last_scraped_dates": [
+        "2026-05-15"
+      ]
+    },
+    "2026-06-14": {
+      "source_rows": 30259,
+      "missing_or_nonpositive_price": 8744,
+      "advertised_under_30": 5540,
+      "advertised_under_30_with_price": 5019,
+      "dashboard_filter_rows": 1816,
+      "dashboard_filter_priced": 1539,
+      "unknown_minimum_nights": 2,
+      "clean_rows": 30259,
+      "rejected_rows": 0,
+      "room_types": {
+        "Private room": 12713,
+        "Entire home/apt": 16808,
+        "Hotel room": 520,
+        "Shared room": 218
+      },
+      "last_scraped_dates": [
+        "2026-06-14",
+        "2026-06-15",
+        "2026-06-22",
+        "2026-06-23"
+      ]
+    },
+    "2026-09-14": {
+      "source_rows": 29918,
+      "missing_or_nonpositive_price": 10512,
+      "advertised_under_30": 5771,
+      "advertised_under_30_with_price": 5139,
+      "dashboard_filter_rows": 3812,
+      "dashboard_filter_priced": 3310,
+      "unknown_minimum_nights": 8,
+      "clean_rows": 29918,
+      "rejected_rows": 0,
+      "room_types": {
+        "Entire home/apt": 16410,
+        "Private room": 12853,
+        "Hotel room": 463,
+        "Shared room": 192
+      },
+      "last_scraped_dates": [
+        "2026-09-14",
+        "2026-09-15"
+      ]
+    },
+    "2026-10-04": {
+      "source_rows": 29577,
+      "missing_or_nonpositive_price": 10176,
+      "advertised_under_30": 5656,
+      "dashboard_filter_rows": 3816,
+      "advertised_under_30_with_price": 5042,
+      "dashboard_filter_priced": 3336,
+      "clean_rows": 29577,
+      "rejected_rows": 0,
+      "room_types": {
+        "Private room": 12914,
+        "Entire home/apt": 16080,
+        "Hotel room": 387,
+        "Shared room": 196
+      },
+      "last_scraped_dates": [
+        "2026-10-05",
+        "2026-10-06"
+      ]
+    },
+    "2023-03-06": {
+      "source_rows": 42931,
+      "invalid_scrape_date": 42931,
+      "advertised_under_30": 22806,
+      "advertised_under_30_with_price": 22787,
+      "missing_or_nonpositive_price": 27,
+      "clean_rows": 42931,
+      "rejected_rows": 0,
+      "room_types": {
+        "Entire home/apt": 24279,
+        "Private room": 17879,
+        "Hotel room": 197,
+        "Shared room": 576
+      },
+      "last_scraped_dates": []
+    },
+    "2023-12-04": {
+      "source_rows": 39627,
+      "advertised_under_30": 4219,
+      "advertised_under_30_with_price": 4219,
+      "clean_rows": 39627,
+      "rejected_rows": 0,
+      "room_types": {
+        "Entire home/apt": 21246,
+        "Private room": 17665,
+        "Hotel room": 171,
+        "Shared room": 545
+      },
+      "last_scraped_dates": [
+        "2023-12-04",
+        "2023-12-05",
+        "2023-12-06"
+      ]
+    }
+  },
+  "streeteasy": {
+    "clean_rows": 184730,
+    "first_observation": "2010-01-01",
+    "last_observation": "2026-11-01",
+    "area_types": {
+      "neighborhood": 178640,
+      "borough": 5075,
+      "city": 1015
+    },
+    "bedroom_categories": [
+      "all",
+      "one",
+      "studio",
+      "three_plus",
+      "two"
+    ],
+    "neighborhood_crosswalk": "unverified; dashboard uses borough context only"
+  },
+  "sources": [],
+  "geography": {
+    "source_features": 233,
+    "unique_neighborhoods": 230,
+    "multipart_names_combined": 3
+  },
+  "csv_exports": {
+    "neighborhoods.csv": 230,
+    "listings-2025-06-04.csv": 36587,
+    "listings-2025-12-04.csv": 36261,
+    "listings-2026-01-15.csv": 36282,
+    "listings-2026-03-16.csv": 35979,
+    "listings-2026-04-14.csv": 35036,
+    "listings-2026-05-14.csv": 28994,
+    "listings-2026-06-14.csv": 30259,
+    "listings-2026-09-14.csv": 29918,
+    "listings-2026-10-04.csv": 29577,
+    "listings-2023-03-06.csv": 42931,
+    "listings-2023-12-04.csv": 39627,
+    "market_areas.csv": 182,
+    "residential_monthly.csv": 184730
+  }
+}

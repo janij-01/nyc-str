@@ -1,0 +1,9 @@
+{
+  "snapshots": 9,
+  "listing_snapshot_rows": 298893,
+  "price_usable_snapshots": 7,
+  "missing_pre_enforcement_listings": true,
+  "database_modified": false,
+  "ose_reports": "Attempted published FY2023\u2013FY2026 XLSX report downloads; no files retrieved; batch encountered HTTP 403.",
+  "scope": "Raw historical sources downloaded and validated. Newest raw additions are not yet cleaned or imported."
+}
