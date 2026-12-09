@@ -2,14 +2,14 @@
 
 Working folder: `/Users/an/Documents/Fall26/data-engineer/final-project`.
 
-Explore neighborhood Airbnb concentration, advertised nightly prices and historical listing changes, with separate borough-level residential rental context. Local Law 18 is no longer the central research question: available history cannot support a policy-impact evaluation.
+Did Local Law 18 achieve its goals, and what does that mean for renters, hosts and city analysts? This pipeline tracks NYC Airbnb listings across 230 neighborhoods and 11 snapshots (March 2023 to October 2026), with borough-level StreetEasy rents as context.
 
 ## Current status
 
 - All eleven downloaded Airbnb snapshots cleaned: **381,451 listing-snapshot records**, no rejected listings.
 - User confirmed AWS PostgreSQL table totals: listings 381451, neighborhoods 230, market areas 182, residential monthly 184730.
 - Existing Node/D3 dashboard reads the online PostgreSQL database through a read-only API. Raw and cleaned files are ingestion inputs only.
-- Redesign implemented: simultaneous nightly-price and listing-count charts, selected neighborhood highlighted beside up to four shared-boundary neighbors; Price YoY replaced with priced listing counts; separate residential borough chart. Policy annotation and framing removed.
+- Redesign implemented: simultaneous nightly-price and listing-count charts, selected neighborhood highlighted beside up to four shared-boundary neighbors; Price YoY replaced with priced listing counts; separate residential borough chart.
 - Work resumed at user request. See [HANDOFF.md](HANDOFF.md) for current implementation and validation details.
 
 ## Start the existing dashboard
