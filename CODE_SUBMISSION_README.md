@@ -25,7 +25,8 @@ This package contains the code used to prepare and serve the final project. Repo
 | web/public/ | D3 map, linked table, comparison charts and CSS |
 | web/package-lock.json | Pinned Node dependency installation |
 | tests/test_clean.py | Four normalization edge-case tests |
-| evidence/ | Frozen source manifest, query text/results and quality/export reports |
+| data/reports/ | Quality report, rejected-row logs and source/download validation reports |
+| data/raw/manifest.json | Frozen source manifest with SHA-256 values |
 
 `expand_sources.py`, `inventory_history.py` and `download_policy_history.py` preserve historical acquisition work. They contain original machine-specific archive paths and exploratory unavailable URLs. They are not part of the portable rebuild sequence; do not run them to replace the final package manifest. The final project does not use archived OSE/311 or synthetic prototypes as dashboard inputs.
 
